@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['crocodile crack', 'lateral crack', 'longitudinal crack', 'pothole']
+
+roboflow:
+  workspace: road-damage-dataset
+  project: rsdd-wthdf
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/road-damage-dataset/rsdd-wthdf/dataset/1
